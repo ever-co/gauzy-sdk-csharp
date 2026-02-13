@@ -1,0 +1,14 @@
+bin/
+obj/
+*.nupkg
+*.user
+*.suo
+.vs/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
