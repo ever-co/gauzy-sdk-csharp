@@ -9,7 +9,7 @@
     <Authors>Ever Co. LTD</Authors>
     <Company>Ever Co. LTD</Company>
     <Description>C# SDK for the Ever Gauzy API</Description>
-    <PackageLicenseExpression>AGPL-3.0-only</PackageLicenseExpression>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageProjectUrl>https://github.com/ever-co/ever-gauzy-sdk-csharp</PackageProjectUrl>
     <RepositoryUrl>https://github.com/ever-co/ever-gauzy-sdk-csharp</RepositoryUrl>
     <PackageTags>gauzy;ever-gauzy;sdk;api;client;kiota</PackageTags>
