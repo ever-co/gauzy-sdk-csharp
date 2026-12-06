@@ -45,7 +45,7 @@ The Gauzy API supports multiple authentication methods:
 
 ```bash
 git clone https://github.com/ever-co/gauzy-sdk-csharp.git
-cd ever-gauzy-sdk-csharp
+cd gauzy-sdk-csharp
 dotnet build
 dotnet test
 ```
