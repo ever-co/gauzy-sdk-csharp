@@ -10,8 +10,8 @@
     <Company>Ever Co. LTD</Company>
     <Description>C# SDK for the Ever Gauzy API</Description>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
-    <PackageProjectUrl>https://github.com/ever-co/ever-gauzy-sdk-csharp</PackageProjectUrl>
-    <RepositoryUrl>https://github.com/ever-co/ever-gauzy-sdk-csharp</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/ever-co/gauzy-sdk-csharp</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/ever-co/gauzy-sdk-csharp</RepositoryUrl>
     <PackageTags>gauzy;ever-gauzy;sdk;api;client;kiota</PackageTags>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
